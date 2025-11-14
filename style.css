@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    background-color: rgb(0, 0, 0);
+    opacity: 1;
+    justify-content: center;
+    /* horizontal */
+    align-items: center;
+}
+
+.header {
+    padding: 20px;
+    width: 100%;
+    height: 100px;
+    background: linear-gradient(135deg, #423d75 0%, #0b1b3a 50%, #0d47a1 100%);
+}
+
+.img-logo {
+    margin: auto;
+    display: block;
+    position: relative;
+    top: 50px;
+    gap: 25px;
+    width: 130px;
+    border-radius: 50%;
+    border: 10px solid;
+    border-color: rgb(42, 42, 88);
+    z-index: 3;
+}
+
+.card {
+    margin: 0 auto;
+    width: 550px;
+    height: 800px;
+    background-color: #191919;
+    border-radius: 18px;
+    position: relative;
+    top: -50px;
+}
+
+h1 {
+    position: relative;
+    top: 130px;
+    color: white;
+    text-align: center;
+}
+
+.p-desc {
+    /* position: relative; */
+    margin-top: 130px;
+    color: white;
+    text-align: center;
+}
+
+.imgs {
+    border-top: 1px solid gray;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    gap: 60px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    /* centraliza os itens */
+    margin-top: 10px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #e5e5e5;
+    border-top: 1px solid #e5e5e5;
+}
+
+.a-img {
+    
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    margin-bottom: 20px;
+
+}
+
+.a-img p {
+    position: relative;
+    top: 73px;
+    
+    
+}
+
+.img-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 6px;
+    object-fit: cover;
+    margin: 0 5px;
+}
+
+.p-mkt {
+    padding: 20px;
+
+    margin: 0 auto;
+    color: white;
+    font-size: 20px;
+    width: 350px;
+    margin-top: 30px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+ul {
+    padding: 0;
+
+}
+
+li {
+    margin-top: 20px;
+    text-align: center;
+    list-style: none;
+    display: flex;
+    justify-content:center;  
+
+}
+
+.link {
+    display: inline-block;        /* permite largura fixa mas respeita o conteúdo */
+    width: 250px;                 /* largura fixa igual para todos */
+    max-width: 80%;               /* evita overflow em telas pequenas */
+     padding: 20px 20px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #09034a 0%, #0d47a1 100%);
+    color: white;
+    text-decoration: none;
+    text-align: center;
+}
+
+.link:hover{
+    filter: brightness(0.95);
+    transform: translateY(-3px);
+    transition: all 0.18s ease;
+}
+
+@media only screen and (max-width: 768px){
+    .card{
+        width: 90%;
+    }
+}
